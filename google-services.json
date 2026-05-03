@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "418148953258",
+    "project_id": "customerapp-dcab4",
+    "storage_bucket": "customerapp-dcab4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:418148953258:android:72168e8197fa69709a74d3",
+        "android_client_info": {
+          "package_name": "com.paribeshn.CustomerApp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvmVDg97CMrEKUfSPP_ONqiVZGWBGoVHY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
